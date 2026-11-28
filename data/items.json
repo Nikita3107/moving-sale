@@ -1,0 +1,55 @@
+{
+  "settings": {
+    "title": "Moving Sale",
+    "heading": "Good things deserve a second home.",
+    "intro": "I'm relocating to another city and can't take everything with me. Everything here has been well looked after and is ready for its next owner.",
+    "location": "Indiranagar, Bengaluru — pickup only",
+    "whatsapp_number": "919999999999",
+    "footer": "All items are pre-owned and sold as is. Pickup only — message me on WhatsApp to arrange a visit."
+  },
+  "items": [
+    {
+      "id": "ITEM001",
+      "name": "Study Table",
+      "description": "Spacious solid sheesham wood study table with two drawers and a cable cut-out at the back. Comfortably fits a 27\" monitor, a laptop and a desk lamp, with room to spare.\n\nA few light scratches on the top surface (visible in photo 3), otherwise in excellent condition. Dimensions: 120 × 60 × 75 cm. Comes apart easily for transport — legs unscrew.",
+      "price": 3500,
+      "available_from": "2026-12-15",
+      "age": "2 years",
+      "availability": "available",
+      "product_url": "https://www.amazon.in/",
+      "photos": ["study-table-1.svg", "study-table-2.svg", "study-table-3.svg"]
+    },
+    {
+      "id": "ITEM002",
+      "name": "Ergonomic Office Chair",
+      "description": "High-back mesh chair with adjustable lumbar support, 3D armrests, seat-height adjustment and tilt lock. Used daily for work-from-home; the mesh is clean and the gas lift works perfectly.",
+      "price": 6000,
+      "available_from": "2026-12-20",
+      "age": "18 months",
+      "availability": "available",
+      "product_url": "",
+      "photos": ["office-chair-1.svg", "office-chair-2.svg", "office-chair-3.svg"]
+    },
+    {
+      "id": "ITEM003",
+      "name": "Front-Load Washing Machine (7 kg)",
+      "description": "Fully automatic 7 kg front loader with inverter motor, 15 wash programmes and a quick-wash mode. Very quiet, serviced in October 2026. Inlet and outlet pipes included.",
+      "price": 14500,
+      "available_from": "2026-12-28",
+      "age": "3 years",
+      "availability": "sold",
+      "product_url": "https://www.flipkart.com/",
+      "photos": ["washing-machine-1.svg"]
+    },
+    {
+      "id": "ITEM004",
+      "name": "Five-Tier Bookshelf",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["bookshelf-1.svg", "bookshelf-2.svg"]
+    }
+  ]
+}
