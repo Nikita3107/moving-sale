@@ -23,6 +23,7 @@ A tiny static website for selling household items before a move. Plain HTML, CSS
    {
      "id": "ITEM005",
      "name": "Three-Seater Sofa",
+     "category": "Furniture",
      "description": "Grey fabric sofa, very comfortable.\n\nCovers are removable and washable.",
      "price": 9000,
      "available_from": "2026-12-20",
@@ -52,6 +53,7 @@ Items appear in the order they're listed in the file, and the photo/details side
 |---|---|---|
 | `id` | recommended | Unique, e.g. `ITEM001`. Also lets you link straight to an item: `…/#ITEM001` |
 | `name` | yes | |
+| `category` | recommended | One of `Kitchen`, `Furniture`, `Electronics`, `Decoration`, `Others`. Missing or unknown values go under Others. Each category gets a tab at the top of the page (tabs with no items are hidden), and `…/#kitchen` opens that tab directly. |
 | `description` | recommended | Any length. Use `\n` for a line break and `\n\n` for a new paragraph. Write `\"` for a double quote inside the text. |
 | `price` | recommended | Number in INR, e.g. `3500`. Shown as ₹3,500. Leave out to show "Price on request". |
 | `available_from` | optional | `YYYY-MM-DD`. Past dates show as "Now". Free text like `"Mid December"` also works. |
@@ -62,7 +64,7 @@ Items appear in the order they're listed in the file, and the photo/details side
 
 ### Site settings
 
-The `settings` block at the top of `data/items.json` holds the title, heading, intro, location, footer and **the WhatsApp number** (the only place it lives). Use the full international number with digits only, e.g. `919876543210` for +91 98765 43210.
+The `settings` block at the top of `data/items.json` holds the title, heading, intro, location, footer and **the WhatsApp number** (the only place it lives). Use the full international number with digits only, e.g. `919876543210` for +91 98765 43210. To use different categories, add `"categories": ["Kitchen", "Furniture", "Electronics", "Decoration", "Others"]` with your own names; tabs follow that order.
 
 ### JSON tips
 

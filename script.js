@@ -161,7 +161,8 @@
       ticking = true;
       requestAnimationFrame(function () {
         ticking = false;
-        var w = track.clientWidth || 1;
+        var w = track.clientWidth;
+        if (!w) return;
         var index = Math.round(track.scrollLeft / w);
         if (index !== current) update(index);
       });
@@ -172,12 +173,15 @@
       if (e.key === "ArrowRight") { e.preventDefault(); go(current + 1); }
     });
 
-    // Keep the current photo in place when the window is resized.
-    window.addEventListener("resize", function () {
+    // Keep the current photo in place when the slider is resized or re-shown in a tab.
+    function realign() {
+      if (!track.clientWidth) return;
       track.style.scrollBehavior = "auto";
       track.scrollLeft = current * track.clientWidth;
       track.style.scrollBehavior = "";
-    });
+    }
+    if (window.ResizeObserver) new ResizeObserver(realign).observe(track);
+    else window.addEventListener("resize", realign);
 
     if (photos.length > 1) {
       prev.addEventListener("click", function () { go(current - 1); });
@@ -294,21 +298,97 @@
       return;
     }
 
-    var fragment = document.createDocumentFragment();
+    // Build every item once; tabs only choose which ones are on the page.
+    var categories = categoryList(settings);
+    var entries = [];
     items.forEach(function (raw, i) {
       if (!raw || typeof raw !== "object") return;
       try {
-        fragment.appendChild(buildItem(raw, i, settings));
+        entries.push({ category: categoryOf(raw, categories), node: buildItem(raw, i, settings) });
       } catch (err) {
         console.error("Could not render item", raw, err);
       }
     });
-    itemsEl.replaceChildren(fragment);
 
-    // Jump to an item if the URL has #ITEM001 etc.
-    if (location.hash) {
-      var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    buildTabs(entries, categories);
+
+    // #kitchen opens that tab; #ITEM001 jumps to that item.
+    var hash = decodeURIComponent(location.hash.slice(1));
+    var hashCategory = categories.filter(function (c) { return slug(c) === hash.toLowerCase(); })[0];
+    showCategory(hashCategory || ALL, false);
+    if (hash && !hashCategory) {
+      var target = document.getElementById(hash);
       if (target) target.scrollIntoView();
+    }
+  }
+
+  // ---------- Categories ----------
+
+  var ALL = "All";
+  var DEFAULT_CATEGORIES = ["Kitchen", "Furniture", "Electronics", "Decoration", "Others"];
+  var currentEntries = [];
+  var tabButtons = {};
+
+  function slug(name) {
+    return name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  }
+
+  function categoryList(settings) {
+    var list = Array.isArray(settings.categories) ? settings.categories.map(clean).filter(Boolean) : [];
+    list = list.length ? list : DEFAULT_CATEGORIES.slice();
+    if (list.indexOf("Others") === -1) list.push("Others");
+    return list;
+  }
+
+  // Match case-insensitively; anything missing or unknown goes to "Others".
+  function categoryOf(raw, categories) {
+    var value = clean(raw.category).toLowerCase();
+    return categories.filter(function (c) { return c.toLowerCase() === value; })[0] || "Others";
+  }
+
+  function buildTabs(entries, categories) {
+    currentEntries = entries;
+    var tabsEl = document.getElementById("tabs");
+    var inner = el("div", "tabs-inner");
+
+    function count(name) {
+      return entries.filter(function (e) { return name === ALL || e.category === name; }).length;
+    }
+
+    // "All" first, then only categories that have items.
+    [ALL].concat(categories).forEach(function (name) {
+      var n = count(name);
+      if (!n) return;
+      var tab = el("button", "tab", name);
+      tab.type = "button";
+      tab.setAttribute("role", "tab");
+      tab.appendChild(el("span", "count", String(n)));
+      tab.addEventListener("click", function () { showCategory(name, true); });
+      tabButtons[name] = tab;
+      inner.appendChild(tab);
+    });
+
+    tabsEl.replaceChildren(inner);
+    tabsEl.hidden = inner.children.length < 3; // no point in tabs for a single category
+  }
+
+  function showCategory(name, fromClick) {
+    if (!tabButtons[name]) name = ALL;
+    Object.keys(tabButtons).forEach(function (key) {
+      tabButtons[key].setAttribute("aria-selected", key === name ? "true" : "false");
+    });
+
+    var fragment = document.createDocumentFragment();
+    currentEntries.forEach(function (e) {
+      if (name === ALL || e.category === name) fragment.appendChild(e.node);
+    });
+    itemsEl.replaceChildren(fragment); // keeps the image/details alternation per tab
+
+    if (fromClick) {
+      history.replaceState(null, "", name === ALL ? location.pathname + location.search : "#" + slug(name));
+      var tabsEl = document.getElementById("tabs");
+      if (tabsEl.getBoundingClientRect().top <= 0) tabsEl.scrollIntoView();
+      tabButtons[name].scrollIntoView({ block: "nearest", inline: "nearest" });
     }
   }
 

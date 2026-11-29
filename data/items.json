@@ -11,6 +11,7 @@
     {
       "id": "ITEM001",
       "name": "Carrom board",
+      "category": "Others",
       "description": "Carrom board purchased from Decathlon, approximately 1 year old and in good condition.A set of carrom coins and carrom powder will be given FREE with the board.",
       "price": 2200,
       "available_from": "Available from Today",
@@ -22,6 +23,7 @@
     {
       "id": "ITEM002",
       "name": "Samsung Fully Automatic Washing Machine",
+      "category": "Electronics",
       "description": "Samsung fully automatic washing machine in good working condition. Purchased from a friend and used for the last 6 months. The machine has been functioning well and using it for daily basis.",
       "price": 4500,
       "available_from": "2026-12-20",
@@ -33,23 +35,234 @@
     {
       "id": "ITEM003",
       "name": "Inalsa Maxie Classic 600W Food Processor",
+      "category": "Kitchen",
       "description": "Inalsa Maxie Classic 600W all-in-one food processor, purchased from a retail store approximately 3 years ago. It has been used regularly for daily kitchen tasks and is in good working condition. All functions are working properly.Suitable for everyday food preparation and kitchen us",
       "price": 2500,
       "available_from": "2026-12-28",
       "age": "3 years",
       "availability": "Available",
       "product_url": "https://www.flipkart.com/inalsa-fiesta-lx-650-w-food-processor/p/itmewfmzz8xy8gra",
-      "photos": ["washing-machine-1.svg"]
+      "photos": ["mix-1.JPG", "mix-2.JPG", "mix-3.JPG"]
     },
     {
       "id": "ITEM004",
-      "name": "Five-Tier Bookshelf",
+      "name": "Fridge",
+      "category": "Kitchen",
       "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
       "price": 2200,
       "available_from": "2026-11-01",
       "age": "4 years",
       "availability": "available",
-      "photos": ["bookshelf-1.svg", "bookshelf-2.svg"]
+      "photos": ["fridge-1.JPG", "fridge-2.JPG", "fridge-3.JPG"]
+    },
+    {
+      "id": "ITEM005",
+      "name": "Plant Pots",
+      "category": "Decoration",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["pot-1.JPG", "pot-2.JPG", "pot-3.JPG", "pot-4.JPG"]
+    },
+    {
+      "id": "ITEM006",
+      "name": "Buckets with Mug",
+      "category": "Others",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["buckets-1.JPG"]
+    },
+    {
+      "id": "ITEM007",
+      "name": "Beanbag",
+      "category": "Furniture",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["beanbag-1.JPG", "beanbag-2.JPG"]
+    },
+    {
+      "id": "ITEM007",
+      "name": "Dustbin",
+      "category": "Others",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["dustbin-1.JPG", "dustbin-1.JPG", "dustbin-3.JPG"]
+    },
+    {
+      "id": "ITEM008",
+      "name": "Long Broom & Dustpan",
+      "category": "Others",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["long-broom-dustpan-1.JPG"]
+    },
+    {
+      "id": "ITEM009",
+      "name": "Mop Bucket",
+      "category": "Others",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["mop-bucket-1.JPG", "mop-bucket-2.JPG", "mop-bucket-3.JPG", "mop-bucket-4.JPG"]
+    },
+    {
+      "id": "ITEM0010",
+      "name": "Oven",
+      "category": "Kitchen",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["oven-1.JPG", "oven-2.JPG", "oven-3.JPG"]
+    },
+    {
+      "id": "ITEM0011",
+      "name": "Recliner",
+      "category": "Furniture",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["recliner-1.JPG", "recliner-2.JPG", "recliner-3.JPG"]
+    },
+    {
+      "id": "ITEM0012",
+      "name": "Red Stool",
+      "category": "Furniture",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["red-stool-1.JPG", "red-stool-2.JPG"]
+    },
+    {
+      "id": "ITEM0013",
+      "name": "Shoe Rack with Cover",
+      "category": "Furniture",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["shoe-rack-1.JPG", "shoe-rack-2.JPG"]
+    },
+    {
+      "id": "ITEM0013",
+      "name": "Small Dustbin",
+      "category": "Others",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["small-dustbin-1.JPG"]
+    },
+    {
+      "id": "ITEM0014",
+      "name": "Small Study Table",
+      "category": "Furniture",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["small-table-1.JPG", "small-table-2.JPG", "small-table-3.JPG"]
+    },
+    {
+      "id": "ITEM0015",
+      "name": "Wooden Table",
+      "category": "Furniture",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["wooden-table-1.JPG", "wooden-table-2.JPG", "wooden-table-3.JPG"]
+    },
+    {
+      "id": "ITEM0015",
+      "name": "Wiper",
+      "category": "Others",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["wiper-1.JPG"]
+    },
+    {
+      "id": "ITEM0016",
+      "name": "Glass Set",
+      "category": "Kitchen",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["glass-1.JPG", "glass-2.JPG"]
+    },
+    {
+      "id": "ITEM0017",
+      "name": "Egg Boiler",
+      "category": "Kitchen",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["boiler-1.JPG", "boiler-2.JPG"]
+    },
+    {
+      "id": "ITEM0018",
+      "name": "Stove & Cylinder",
+      "category": "Kitchen",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["stove-cylinder-1.JPG", "stove-cylinder-2.JPG", "stove-cylinder-3.JPG", "stove-cylinder-4.JPG", "stove-cylinder-5.JPG"]
+    },
+    {
+      "id": "ITEM0019",
+      "name": "Room Setup",
+      "category": "Decoration",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["room-setup-1.JPG", "room-setup-2.JPG", "room-setup-3.JPG", "room-setup-4.JPG", "room-setup-5.JPG"]
+    },
+    {
+      "id": "ITEM0019",
+      "name": "Glass Set",
+      "category": "Kitchen",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["glass-set-1.JPG", "glass-set-2.JPG", "glass-set-3.JPG", "glass-set-4.JPG", "glass-set-5.JPG", "glass-set-6.JPG", "glass-set-7.JPG", "glass-set-8.JPG", "glass-set-9.JPG"]
     }
   ]
 }

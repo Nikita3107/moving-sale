@@ -35,8 +35,9 @@ img { display: block; max-width: 100%; }
   max-width: var(--max);
   margin: 0 auto;
   padding: clamp(56px, 10vw, 120px) var(--gutter) clamp(40px, 7vw, 80px);
-  border-bottom: 1px solid var(--line);
 }
+
+.intro + .tabs[hidden] + #items { border-top: 1px solid var(--line); }
 
 .eyebrow {
   margin: 0 0 20px;
@@ -70,6 +71,45 @@ img { display: block; max-width: 100%; }
   font-size: 15px;
   color: var(--muted);
 }
+
+/* ---------- Category tabs ---------- */
+
+.tabs {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.tabs-inner {
+  display: flex;
+  gap: clamp(20px, 3vw, 36px);
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tabs-inner::-webkit-scrollbar { display: none; }
+
+.tab {
+  flex: 0 0 auto;
+  padding: 18px 0 16px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.tab:hover { color: var(--text); }
+.tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--text); }
+.tab .count { margin-left: 6px; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 
 /* ---------- Item list ---------- */
 
