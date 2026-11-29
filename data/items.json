@@ -53,7 +53,7 @@
       "available_from": "2026-11-01",
       "age": "4 years",
       "availability": "available",
-      "photos": ["fridge-1.JPG", "fridge-2.JPG", "fridge-3.JPG"]
+      "photos": ["fridge-1.JPG", "fridge-2.JPG", "fridge-4.JPG"]
     },
     {
       "id": "ITEM005",
@@ -254,7 +254,7 @@
       "photos": ["room-setup-1.JPG", "room-setup-2.JPG", "room-setup-3.JPG", "room-setup-4.JPG", "room-setup-5.JPG"]
     },
     {
-      "id": "ITEM0019",
+      "id": "ITEM0020",
       "name": "Glass Set",
       "category": "Kitchen",
       "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
@@ -263,6 +263,28 @@
       "age": "4 years",
       "availability": "available",
       "photos": ["glass-set-1.JPG", "glass-set-2.JPG", "glass-set-3.JPG", "glass-set-4.JPG", "glass-set-5.JPG", "glass-set-6.JPG", "glass-set-7.JPG", "glass-set-8.JPG", "glass-set-9.JPG"]
+    },
+    {
+      "id": "ITEM0017",
+      "name": "Matka with Stand",
+      "category": "Kitchen",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["matka-stand-1.JPG"]
+    },
+    {
+      "id": "ITEM0017",
+      "name": "Kaaleen",
+      "category": "Kitchen",
+      "description": "Engineered-wood bookshelf in a walnut finish, five open shelves. Sturdy, no wobble, wall-anchor kit included.",
+      "price": 2200,
+      "available_from": "2026-11-01",
+      "age": "4 years",
+      "availability": "available",
+      "photos": ["kaaleen-1.JPG", "kaaleen-2.JPG"]
     }
   ]
 }
