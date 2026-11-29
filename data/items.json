@@ -10,25 +10,25 @@
   "items": [
     {
       "id": "ITEM001",
-      "name": "Study Table",
-      "description": "Spacious solid sheesham wood study table with two drawers and a cable cut-out at the back. Comfortably fits a 27\" monitor, a laptop and a desk lamp, with room to spare.\n\nA few light scratches on the top surface (visible in photo 3), otherwise in excellent condition. Dimensions: 120 × 60 × 75 cm. Comes apart easily for transport — legs unscrew.",
-      "price": 3500,
-      "available_from": "2026-12-15",
-      "age": "2 years",
+      "name": "Carrom board",
+      "description": "Carrom board purchased from Decathlon, approximately 1 year old and in good condition.The board is being sold along with a set of carrom coins and carrom powder, which will be provided free of cost with the purchase",
+      "price": 2200,
+      "available_from": "2026-12-30",
+      "age": "1 years",
       "availability": "available",
-      "product_url": "https://www.amazon.in/",
+      "product_url": "https://www.decathlon.in/p/8404288/carrom-board-520",
       "photos": ["carrom-1.JPG", "carrom-2.JPG", "carrom-3.JPG", "carrom-4.JPG"]
     },
     {
       "id": "ITEM002",
-      "name": "Ergonomic Office Chair",
-      "description": "High-back mesh chair with adjustable lumbar support, 3D armrests, seat-height adjustment and tilt lock. Used daily for work-from-home; the mesh is clean and the gas lift works perfectly.",
-      "price": 6000,
+      "name": "Samsung Fully Automatic Washing Machine",
+      "description": "Samsung fully automatic washing machine in good working condition. Purchased from a friend and used for the last 6 months. The machine has been functioning well and is being sold due to relocation.",
+      "price": 4500,
       "available_from": "2026-12-20",
-      "age": "18 months",
+      "age": "3 years",
       "availability": "available",
       "product_url": "",
-      "photos": ["office-chair-1.svg", "office-chair-2.svg", "office-chair-3.svg"]
+      "photos": ["washing-machine-1.JPG", "washing-machine-2.JPG", "washing-machine-3.JPG"]
     },
     {
       "id": "ITEM003",
