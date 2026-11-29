@@ -11,9 +11,9 @@
     {
       "id": "ITEM001",
       "name": "Carrom board",
-      "description": "Carrom board purchased from Decathlon, approximately 1 year old and in good condition.The board is being sold along with a set of carrom coins and carrom powder, which will be provided free of cost with the purchase",
+      "description": "Carrom board purchased from Decathlon, approximately 1 year old and in good condition.A set of carrom coins and carrom powder will be given FREE with the board.",
       "price": 2200,
-      "available_from": "2026-12-30",
+      "available_from": "Available from Today",
       "age": "1 years",
       "availability": "available",
       "product_url": "https://www.decathlon.in/p/8404288/carrom-board-520",
@@ -22,7 +22,7 @@
     {
       "id": "ITEM002",
       "name": "Samsung Fully Automatic Washing Machine",
-      "description": "Samsung fully automatic washing machine in good working condition. Purchased from a friend and used for the last 6 months. The machine has been functioning well and is being sold due to relocation.",
+      "description": "Samsung fully automatic washing machine in good working condition. Purchased from a friend and used for the last 6 months. The machine has been functioning well and using it for daily basis.",
       "price": 4500,
       "available_from": "2026-12-20",
       "age": "3 years",
@@ -32,13 +32,13 @@
     },
     {
       "id": "ITEM003",
-      "name": "Front-Load Washing Machine (7 kg)",
-      "description": "Fully automatic 7 kg front loader with inverter motor, 15 wash programmes and a quick-wash mode. Very quiet, serviced in October 2026. Inlet and outlet pipes included.",
-      "price": 14500,
+      "name": "Inalsa Maxie Classic 600W Food Processor",
+      "description": "Inalsa Maxie Classic 600W all-in-one food processor, purchased from a retail store approximately 3 years ago. It has been used regularly for daily kitchen tasks and is in good working condition. All functions are working properly.Suitable for everyday food preparation and kitchen us",
+      "price": 2500,
       "available_from": "2026-12-28",
       "age": "3 years",
-      "availability": "sold",
-      "product_url": "https://www.flipkart.com/",
+      "availability": "Available",
+      "product_url": "https://www.flipkart.com/inalsa-fiesta-lx-650-w-food-processor/p/itmewfmzz8xy8gra",
       "photos": ["washing-machine-1.svg"]
     },
     {
