@@ -187,7 +187,7 @@
       "available_from": "Available from today",
       "age": "1 years",
       "availability": "available",
-      "photos": ["glass-1.JPG", "glass-2.JPG","glass-set-1.JPG", "glass-set-2.JPG", "glass-set-3.JPG", "glass-set-4.JPG", "glass-set-5.JPG", "glass-set-6.JPG", "glass-set-7.JPG", "glass-set-8.JPG", "glass-set-9.JPG]
+      "photos": ["glass-1.JPG", "glass-2.JPG","glass-set-1.JPG", "glass-set-2.JPG", "glass-set-3.JPG", "glass-set-4.JPG", "glass-set-5.JPG", "glass-set-6.JPG", "glass-set-7.JPG", "glass-set-8.JPG", "glass-set-9.JPG"]
     },
     {
       "id": "ITEM0017",
@@ -221,7 +221,6 @@
       "age": "6 years",
       "availability": "available",
       "photos": ["room-setup-1.JPG", "room-setup-2.JPG", "room-setup-3.JPG", "room-setup-4.JPG", "room-setup-5.JPG"]
-    },
-    
+    }
   ]
 }
