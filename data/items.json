@@ -17,7 +17,7 @@
       "available_from": "Available from Today",
       "age": "1 years",
       "availability": "available",
-      "product_url": "",
+      "product_url": "https://www.decathlon.in/p/8404288/carrom-board-520",
       "photos": ["carrom-1.JPG", "carrom-2.JPG", "carrom-3.JPG", "carrom-4.JPG"]
     },
     {
@@ -25,7 +25,7 @@
       "name": "Samsung Fully Automatic Washing Machine",
       "category": "Electronics",
       "description": "Samsung fully automatic washing machine in good working condition. Purchased from a friend and used for the last 6 months. The machine has been functioning well and using it for daily basis.",
-      "price": 4500,
+      "price": 5500,
       "available_from": "2026-12-20",
       "age": "3 years",
       "availability": "available",
@@ -54,7 +54,7 @@
       "age": "8 months",
       "availability": "available",
       "product_url": "https://amzn.in/d/02fxiXz9",
-      "photos": ["fridge-1.JPG", "fridge-2.JPG", "fridge-3.JPG"]
+      "photos": ["fridge-1.JPG", "fridge-2.JPG", "fridge-6.JPG"]
     },
     {
       "id": "ITEM005",
@@ -65,7 +65,7 @@
       "available_from": "Available from today",
       "age": "1 years",
       "availability": "available",
-      "photos": ["pot-1.JPG", "pot-2.JPG", "pot-3.JPG", "pot-4.JPG"]
+      "photos": ["pot-1.JPG", "pot-2.JPG", "pot-3.JPG", "pot-11.JPG", "pot-13.JPG", "pot-4.JPG"]
     },
     {
       "id": "ITEM006",
@@ -98,6 +98,7 @@
       "price": 500,
       "available_from": "Available from today",
       "age": "2 years",
+      "product_url": "https://www.amazon.in/Nayasa-Plastic-Dustbin-Detachable-Kitchen-Bathroom/dp/B07N8Y26X4",
       "availability": "available",
       "photos": ["dustbin-1.JPG", "dustbin-1.JPG", "dustbin-3.JPG"]
     },
