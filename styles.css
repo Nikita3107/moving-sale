@@ -7,6 +7,10 @@
   --accent: #1f6f4a;
   --accent-hover: #185a3c;
   --sold: #9b3b2e;
+  --available-bg: #edf7f1;
+  --available-border: #cde4d6;
+  --sold-bg: #fbeeed;
+  --sold-border: #edd0cc;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --max: 1160px;
@@ -79,8 +83,8 @@ img { display: block; max-width: 100%; }
   top: 0;
   z-index: 10;
   background: var(--bg);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
+  border-top: 1px solid rgba(28, 27, 25, 0.1);
+  border-bottom: 1px solid rgba(28, 27, 25, 0.1);
 }
 
 .tabs-inner {
@@ -116,7 +120,10 @@ img { display: block; max-width: 100%; }
 #items {
   max-width: var(--max);
   margin: 0 auto;
-  padding: 0 var(--gutter);
+  padding: 28px var(--gutter);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
 .status-message {
@@ -130,10 +137,12 @@ img { display: block; max-width: 100%; }
 .item {
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-  gap: clamp(28px, 5vw, 72px);
+  gap: clamp(24px, 4.5vw, 60px);
   align-items: start;
-  padding: clamp(48px, 8vw, 104px) 0;
-  border-bottom: 1px solid var(--line);
+  padding: clamp(24px, 4.5vw, 52px);
+  background: var(--available-bg);
+  border: 1px solid var(--available-border);
+  border-radius: 12px;
 }
 
 /* Alternate image / details automatically by position */
@@ -146,8 +155,8 @@ img { display: block; max-width: 100%; }
 
 .stage {
   position: relative;
-  background: var(--surface);
-  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.65);
+  border-radius: 6px;
   overflow: hidden;
 }
 
@@ -270,8 +279,8 @@ img { display: block; max-width: 100%; }
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
-.badge.available { background: #e3f1e9; color: var(--accent); }
-.badge.sold { background: #f6e4e0; color: var(--sold); }
+.badge.available { background: #d4ecde; color: var(--accent); }
+.badge.sold { background: #f4d6d1; color: var(--sold); }
 
 .item h2 {
   margin: 0 0 8px;
@@ -302,8 +311,8 @@ img { display: block; max-width: 100%; }
   gap: 10px 24px;
   margin: 0 0 32px;
   padding: 20px 0;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
+  border-top: 1px solid rgba(28, 27, 25, 0.1);
+  border-bottom: 1px solid rgba(28, 27, 25, 0.1);
   font-size: 15px;
 }
 .facts dt { color: var(--muted); }
@@ -351,6 +360,10 @@ img { display: block; max-width: 100%; }
 
 /* ---------- Sold state ---------- */
 
+.item.is-sold {
+  background: var(--sold-bg);
+  border-color: var(--sold-border);
+}
 .item.is-sold .stage img { filter: grayscale(1); opacity: 0.6; }
 .item.is-sold .thumb img { filter: grayscale(1); }
 .item.is-sold h2,

@@ -24,6 +24,11 @@
     return String(value).trim();
   }
 
+  function isSold(value) {
+    var s = clean(value).toLowerCase().replace(/[\s_-]+/g, "");
+    return s === "sold" || s === "soldout";
+  }
+
   function formatPrice(value) {
     var n = Number(String(value == null ? "" : value).replace(/[^0-9.]/g, ""));
     if (!clean(value) || !isFinite(n)) return "";
@@ -205,7 +210,7 @@
       price: formatPrice(raw.price),
       availableFrom: formatDate(raw.available_from),
       age: clean(raw.age),
-      sold: clean(raw.availability).toLowerCase() === "sold",
+      sold: isSold(raw.availability),
       productUrl: safeUrl(raw.product_url),
       photos: photoList(raw.photos)
     };
@@ -277,7 +282,7 @@
     if (clean(settings.location)) setText("site-location", "📍 " + clean(settings.location));
     if (clean(settings.title)) document.title = clean(settings.title);
 
-    var sold = items.filter(function (i) { return clean(i && i.availability).toLowerCase() === "sold"; }).length;
+    var sold = items.filter(function (i) { return isSold(i && i.availability); }).length;
     var available = items.length - sold;
     setText("site-summary", available + " available" + (sold ? " · " + sold + " sold" : ""));
   }
