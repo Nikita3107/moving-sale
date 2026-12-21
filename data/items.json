@@ -99,7 +99,7 @@
       "price": 350,
       "available_from": "Available from today",
       "age": "10 months",
-      "availability": "available",
+      "availability": "Sold Out",
       "product_url": "https://www.amazon.in/Cello-Frosty-Bucket-litres-CLO_FRSTY_BCKT_18L_BLU/dp/B095PCF271",
       "photos": [
         "buckets-1.JPG"
@@ -128,7 +128,7 @@
       "available_from": "Available from today",
       "age": "2 years",
       "product_url": "https://www.amazon.in/Nayasa-Plastic-Dustbin-Detachable-Kitchen-Bathroom/dp/B07N8Y26X4",
-      "availability": "available",
+      "availability": "Sold Out",
       "photos": [
         "dustbin-1.JPG",
         "dustbin-1.JPG",
@@ -143,7 +143,7 @@
       "price": 400,
       "available_from": "Available from today",
       "age": "1 years",
-      "availability": "available",
+      "availability": "Sold Out",
       "photos": [
         "long-broom-dustpan-1.JPG"
       ]
