@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "ITEM003",
+      "id": "ITEM0019",
       "name": "Cotton bed mattress, ",
       "category": "Furniture",
       "description": "Cotton bed mattress, custom-made from a local vendor 3 months ago using good-quality fabric and materials. Comfortable, well-cushioned and in excellent condition. No damage or sagging. Selling due to moving out.Size: 78 × 67 × 4.5 inches (L × W × H).",
@@ -304,16 +304,16 @@
       "availability": "available",
       "product_url": "",
       "photos": [
-        "Double mattress-1.jpeg",
-        "Double mattress-2.jpeg"
+        "Double mattress-2.jpeg",
+        "Double mattress-1.jpeg"
       ]
     },
     {
-      "id": "ITEM003",
+      "id": "ITEM0020",
       "name": "Red Cotton bed mattress, ",
       "category": "Furniture",
-      "description": "Cotton bed mattress, custom-made from a local vendor 3 months ago using good-quality fabric and materials. Comfortable, well-cushioned and in excellent condition. No damage or sagging. Selling due to moving out.Size: 78 × 67 × 4.5 inches (L × W × H).",
-      "price": 4000,
+      "description": "Cotton bed mattress, approximately 2 years old and moderately used. In good condition. Well maintained and still comfortable for everyday use. Selling due to moving out.Size: 78 × 67 × 3 inches (L × W × H)",
+      "price": 3500,
       "available_from": "Available from today",
       "age": "2 years",
       "availability": "available",
@@ -324,18 +324,32 @@
       ]
     },
      {
-      "id": "ITEM003",
+      "id": "ITEM0021",
       "name": "Medidation cushion ",
       "category": "Furniture",
-      "description": "Cotton bed mattress, custom-made from a local vendor 3 months ago using good-quality fabric and materials. Comfortable, well-cushioned and in excellent condition. No damage or sagging. Selling due to moving out.Size: 78 × 67 × 4.5 inches (L × W × H).",
+      "description": "Brand New Meditation pillow in purple floral cotton for comfortable meditation sessions. Clean fabric with intact stitching and tufting; cushion holds shape.only 3 months old and rarely used.Size: 31 x 26 x  4.5(L x W x H)",
       "price": 1000,
       "available_from": "Available from today",
       "age": "3 Months",
       "availability": "available",
       "product_url": "",
       "photos": [
-        "Cushion-1.jpeg",
-        "Cushion-2.jpeg"
+        "Cushion-2.jpeg",
+        "Cushion-1.jpeg"
+      ]
+    },
+     {
+      "id": "ITEM0022",
+      "name": "Medidation cushion ",
+      "category": "Furniture",
+      "description": "Brand New Meditation pillow in purple floral cotton for comfortable meditation sessions. Clean fabric with intact stitching and tufting; cushion holds shape.only 3 months old and rarely used.Size: 31 x 26 x  4.5(L x W x H)",
+      "price": 1000,
+      "available_from": "Available from today",
+      "age": "3 Months",
+      "availability": "available",
+      "product_url": "",
+      "photos": [
+        "Single mattress-1-.jpeg"
       ]
     }
     
