@@ -292,23 +292,6 @@
         "stove-cylinder-4.JPG",
         "stove-cylinder-5.JPG"
       ]
-    },
-    {
-      "id": "ITEM0019",
-      "name": "Room Setup",
-      "category": "Decoration",
-      "description": "Mattress(rs 1800) - Solid build with good quality cotton and fabrice Choosen manually on shop, 5 leaf print pillows with cover(rs 400) and a blue patterned rug(rs 300). The mattress, pillows and rug are about 6 months old along with recliner(rs 12500) and beanbag(rs 1500) .Can be bought together or separately.",
-      "price": 16500,
-      "available_from": "2026-12-15",
-      "age": "6 Months",
-      "availability": "available",
-      "photos": [
-        "room-setup-1.JPG",
-        "room-setup-2.JPG",
-        "room-setup-3.JPG",
-        "room-setup-4.JPG",
-        "room-setup-5.JPG"
-      ]
     }
   ]
 }
