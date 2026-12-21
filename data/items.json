@@ -324,12 +324,12 @@
         "Red mattress-1.jpeg"
       ]
     },
-     {
+    {
       "id": "ITEM0021",
       "name": "Medidation cushion ",
       "category": "Furniture",
       "description": "Brand New Meditation pillow in purple floral cotton for comfortable meditation sessions. Clean fabric with intact stitching and tufting; cushion holds shape.only 3 months old and rarely used.Size: 31 x 26 x  4.5(L x W x H)",
-      "price": 1000,
+      "price": 600,
       "available_from": "Available from today",
       "age": "3 Months",
       "availability": "available",
@@ -339,12 +339,12 @@
         "Cushion-1.jpeg"
       ]
     },
-     {
+    {
       "id": "ITEM0022",
       "name": "Single bed mattress ",
       "category": "Furniture",
       "description": "Single bed mattress, only 3 months old, in brand-new condition. Custom-made from a local vendor using good-quality materials. Clean fabric, intact stitching and tufting, and retains its shape well. Selling due to moving out.Single Bed Mattress Length: 78 inches,Width: 34 inches,Height (Thickness): 4 inches",
-      "price": 3000,
+      "price": 2000,
       "available_from": "Available from today",
       "age": "3 Months",
       "availability": "available",
@@ -352,7 +352,35 @@
       "photos": [
         "Single mattress-1-.jpeg"
       ]
+    },
+    {
+      "id": "ITEM0023",
+      "name": "Kitchen Baskets (Set of 3)",
+      "category": "Kitchen",
+      "description": "Set of 3 round plastic kitchen baskets with floral cutout design (2 purple and 1 small yellow), great for storing fruits, vegetables, or kitchen essentials. In good condition.",
+      "price": 150,
+      "available_from": "Available from today",
+      "age": "3 months",
+      "availability": "available",
+      "product_url": "",
+      "photos": [
+        "small-basket.jpeg"
+      ]
+    },
+    {
+      "id": "ITEM0024",
+      "name": "Dish Drainer",
+      "category": "Kitchen",
+      "description": "Blue plastic dish drainer rack with a removable drip tray and clip-on cutlery holder. Sturdy and in good condition.",
+      "price": "250",
+      "available_from": "Available from today",
+      "age": "1 year",
+      "availability": "available",
+      "product_url": "",
+      "photos": [
+        "dish-drainer-2.jpeg",
+        "dish-drainer.jpeg"
+      ]
     }
-    
   ]
 }
