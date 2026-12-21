@@ -292,6 +292,52 @@
         "stove-cylinder-4.JPG",
         "stove-cylinder-5.JPG"
       ]
-    }
+    },
+    {
+      "id": "ITEM003",
+      "name": "Cotton bed mattress, ",
+      "category": "Furniture",
+      "description": "Cotton bed mattress, custom-made from a local vendor 3 months ago using good-quality fabric and materials. Comfortable, well-cushioned and in excellent condition. No damage or sagging. Selling due to moving out.Size: 78 × 67 × 4.5 inches (L × W × H).",
+      "price": 7000,
+      "available_from": "Available from today",
+      "age": "3 Months",
+      "availability": "available",
+      "product_url": "",
+      "photos": [
+        "Double mattress-1.jpeg",
+        "Double mattress-2.jpeg"
+      ]
+    },
+    {
+      "id": "ITEM003",
+      "name": "Red Cotton bed mattress, ",
+      "category": "Furniture",
+      "description": "Cotton bed mattress, custom-made from a local vendor 3 months ago using good-quality fabric and materials. Comfortable, well-cushioned and in excellent condition. No damage or sagging. Selling due to moving out.Size: 78 × 67 × 4.5 inches (L × W × H).",
+      "price": 4000,
+      "available_from": "Available from today",
+      "age": "2 years",
+      "availability": "available",
+      "product_url": "",
+      "photos": [
+        "Red mattress-1.jpeg",
+        "Red mattress-1.jpeg"
+      ]
+    },
+     {
+      "id": "ITEM003",
+      "name": "Medidation cushion ",
+      "category": "Furniture",
+      "description": "Cotton bed mattress, custom-made from a local vendor 3 months ago using good-quality fabric and materials. Comfortable, well-cushioned and in excellent condition. No damage or sagging. Selling due to moving out.Size: 78 × 67 × 4.5 inches (L × W × H).",
+      "price": 1000,
+      "available_from": "Available from today",
+      "age": "3 Months",
+      "availability": "available",
+      "product_url": "",
+      "photos": [
+        "Cushion-1.jpeg",
+        "Cushion-2.jpeg"
+      ]
+    },
+    
   ]
 }
