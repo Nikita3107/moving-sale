@@ -385,6 +385,21 @@
         "dish-drainer-2.jpeg",
         "dish-drainer.jpeg"
       ]
+    },
+    {
+      "id": "ITEM0025",
+      "name": "Decathlon Badminton Racket Set (BR 100)",
+      "category": "Others",
+      "description": "Decathlon Perfly BR 100 starter badminton set including 2 rackets (blue and red) with sturdy aluminum frames and steel shafts, a shuttlecock, and a mesh carry cover. Purchased approximately 2 years ago, well maintained and in very good condition. Great for beginners and casual play. Selling due to moving out.",
+      "price": 400,
+      "available_from": "Available from today",
+      "age": "2 years",
+      "availability": "available",
+      "product_url": "https://www.decathlon.in/p/8515771_migration/adult-badminton-racket-br-100-set-starter-blue-red",
+      "photos": [
+        "bat-2.jpeg",
+        "bat-1.jpeg"
+      ]
     }
   ]
 }
