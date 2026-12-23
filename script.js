@@ -309,7 +309,11 @@
     items.forEach(function (raw, i) {
       if (!raw || typeof raw !== "object") return;
       try {
-        entries.push({ category: categoryOf(raw, categories), node: buildItem(raw, i, settings) });
+        entries.push({
+          category: categoryOf(raw, categories),
+          sold: isSold(raw.availability),
+          node: buildItem(raw, i, settings)
+        });
       } catch (err) {
         console.error("Could not render item", raw, err);
       }
@@ -332,7 +336,10 @@
   var ALL = "All";
   var DEFAULT_CATEGORIES = ["Kitchen", "Furniture", "Electronics", "Decoration", "Others"];
   var currentEntries = [];
+  var currentCategory = ALL;
+  var availableOnly = false;
   var tabButtons = {};
+  var tabCounts = {};
 
   function slug(name) {
     return name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
@@ -351,42 +358,88 @@
     return categories.filter(function (c) { return c.toLowerCase() === value; })[0] || "Others";
   }
 
+  function countFor(name, onlyAvailable) {
+    return currentEntries.filter(function (e) {
+      if (onlyAvailable && e.sold) return false;
+      return name === ALL || e.category === name;
+    }).length;
+  }
+
+  function updateTabCounts() {
+    Object.keys(tabCounts).forEach(function (name) {
+      tabCounts[name].textContent = String(countFor(name, availableOnly));
+    });
+  }
+
   function buildTabs(entries, categories) {
     currentEntries = entries;
+    tabButtons = {};
+    tabCounts = {};
     var tabsEl = document.getElementById("tabs");
     var inner = el("div", "tabs-inner");
-
-    function count(name) {
-      return entries.filter(function (e) { return name === ALL || e.category === name; }).length;
-    }
+    var hasSold = entries.some(function (e) { return e.sold; });
+    var tabCount = 0;
 
     // "All" first, then only categories that have items.
     [ALL].concat(categories).forEach(function (name) {
-      var n = count(name);
+      var n = countFor(name, false);
       if (!n) return;
       var tab = el("button", "tab", name);
       tab.type = "button";
       tab.setAttribute("role", "tab");
-      tab.appendChild(el("span", "count", String(n)));
+      var badge = el("span", "count", String(n));
+      tab.appendChild(badge);
       tab.addEventListener("click", function () { showCategory(name, true); });
       tabButtons[name] = tab;
+      tabCounts[name] = badge;
       inner.appendChild(tab);
+      tabCount += 1;
     });
 
+    if (hasSold) {
+      var toggle = el("button", "filter-toggle");
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.appendChild(el("span", "filter-switch"));
+      toggle.appendChild(document.createTextNode("Available only"));
+      toggle.addEventListener("click", function () {
+        availableOnly = !availableOnly;
+        toggle.setAttribute("aria-checked", availableOnly ? "true" : "false");
+        updateTabCounts();
+        showCategory(currentCategory, false);
+      });
+      inner.appendChild(toggle);
+    }
+
     tabsEl.replaceChildren(inner);
-    tabsEl.hidden = inner.children.length < 3; // no point in tabs for a single category
+    tabsEl.hidden = tabCount < 3 && !hasSold; // hide only when there's a single category and nothing to filter
   }
 
   function showCategory(name, fromClick) {
     if (!tabButtons[name]) name = ALL;
+    currentCategory = name;
     Object.keys(tabButtons).forEach(function (key) {
       tabButtons[key].setAttribute("aria-selected", key === name ? "true" : "false");
     });
 
     var fragment = document.createDocumentFragment();
+    var shown = 0;
     currentEntries.forEach(function (e) {
-      if (name === ALL || e.category === name) fragment.appendChild(e.node);
+      if (availableOnly && e.sold) return;
+      if (name === ALL || e.category === name) {
+        fragment.appendChild(e.node);
+        shown += 1;
+      }
     });
+
+    if (!shown) {
+      var emptyMsg = name === ALL
+        ? "All items have been sold."
+        : "All items in " + name + " have been sold.";
+      fragment.appendChild(el("p", "status-message", emptyMsg));
+    }
+
     itemsEl.replaceChildren(fragment); // keeps the image/details alternation per tab
 
     if (fromClick) {
