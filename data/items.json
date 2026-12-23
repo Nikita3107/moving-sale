@@ -77,6 +77,66 @@
       ]
     },
     {
+      "id": "ITEM0019",
+      "name": "Cotton bed mattress, ",
+      "category": "Furniture",
+      "description": "Cotton bed mattress, custom-made from a local vendor 3 months ago using good-quality fabric and materials. Comfortable, well-cushioned and in excellent condition. No damage or sagging. Selling due to moving out.Size: 78 × 67 × 4.5 inches (L × W × H).",
+      "price": 7500,
+      "available_from": "Available from today",
+      "age": "3 Months",
+      "availability": "available",
+      "product_url": "",
+      "photos": [
+        "Double mattress-3.jpeg",
+        "Double mattress-2.jpeg",
+        "Double mattress-1.jpeg"
+      ]
+    },
+    {
+      "id": "ITEM0020",
+      "name": "Red Cotton bed mattress, ",
+      "category": "Furniture",
+      "description": "Cotton bed mattress, approximately 2 years old and moderately used. In good condition. Well maintained and still comfortable for everyday use. Selling due to moving out.Size: 78 × 67 × 3 inches (L × W × H)",
+      "price": 3500,
+      "available_from": "Available from today",
+      "age": "2 years",
+      "availability": "available",
+      "product_url": "",
+      "photos": [
+        "Red mattress-1.jpeg",
+        "Red mattress-1.jpeg"
+      ]
+    },
+    {
+      "id": "ITEM0021",
+      "name": "Medidation cushion ",
+      "category": "Furniture",
+      "description": "Brand New Meditation pillow in purple floral cotton for comfortable meditation sessions. Clean fabric with intact stitching and tufting; cushion holds shape.only 3 months old and rarely used.Size: 31 x 26 x  4.5(L x W x H)",
+      "price": 600,
+      "available_from": "Available from today",
+      "age": "3 Months",
+      "availability": "available",
+      "product_url": "",
+      "photos": [
+        "Cushion-2.jpeg",
+        "Cushion-1.jpeg"
+      ]
+    },
+    {
+      "id": "ITEM0022",
+      "name": "Single bed mattress ",
+      "category": "Furniture",
+      "description": "Single bed mattress, only 3 months old, in brand-new condition. Custom-made from a local vendor using good-quality materials. Clean fabric, intact stitching and tufting, and retains its shape well. Selling due to moving out.Single Bed Mattress Length: 78 inches,Width: 34 inches,Height (Thickness): 4 inches",
+      "price": 2000,
+      "available_from": "Available from today",
+      "age": "3 Months",
+      "availability": "available",
+      "product_url": "",
+      "photos": [
+        "Single mattress-1-.jpeg"
+      ]
+    },
+    {
       "id": "ITEM005",
       "name": "Plant Pots",
       "category": "Decoration",
@@ -294,66 +354,6 @@
         "stove-cylinder-3.JPG",
         "stove-cylinder-4.JPG",
         "stove-cylinder-5.JPG"
-      ]
-    },
-    {
-      "id": "ITEM0019",
-      "name": "Cotton bed mattress, ",
-      "category": "Furniture",
-      "description": "Cotton bed mattress, custom-made from a local vendor 3 months ago using good-quality fabric and materials. Comfortable, well-cushioned and in excellent condition. No damage or sagging. Selling due to moving out.Size: 78 × 67 × 4.5 inches (L × W × H).",
-      "price": 7500,
-      "available_from": "Available from today",
-      "age": "3 Months",
-      "availability": "available",
-      "product_url": "",
-      "photos": [
-        "Double mattress-3.jpeg",
-        "Double mattress-2.jpeg",
-        "Double mattress-1.jpeg"
-      ]
-    },
-    {
-      "id": "ITEM0020",
-      "name": "Red Cotton bed mattress, ",
-      "category": "Furniture",
-      "description": "Cotton bed mattress, approximately 2 years old and moderately used. In good condition. Well maintained and still comfortable for everyday use. Selling due to moving out.Size: 78 × 67 × 3 inches (L × W × H)",
-      "price": 3500,
-      "available_from": "Available from today",
-      "age": "2 years",
-      "availability": "available",
-      "product_url": "",
-      "photos": [
-        "Red mattress-1.jpeg",
-        "Red mattress-1.jpeg"
-      ]
-    },
-    {
-      "id": "ITEM0021",
-      "name": "Medidation cushion ",
-      "category": "Furniture",
-      "description": "Brand New Meditation pillow in purple floral cotton for comfortable meditation sessions. Clean fabric with intact stitching and tufting; cushion holds shape.only 3 months old and rarely used.Size: 31 x 26 x  4.5(L x W x H)",
-      "price": 600,
-      "available_from": "Available from today",
-      "age": "3 Months",
-      "availability": "available",
-      "product_url": "",
-      "photos": [
-        "Cushion-2.jpeg",
-        "Cushion-1.jpeg"
-      ]
-    },
-    {
-      "id": "ITEM0022",
-      "name": "Single bed mattress ",
-      "category": "Furniture",
-      "description": "Single bed mattress, only 3 months old, in brand-new condition. Custom-made from a local vendor using good-quality materials. Clean fabric, intact stitching and tufting, and retains its shape well. Selling due to moving out.Single Bed Mattress Length: 78 inches,Width: 34 inches,Height (Thickness): 4 inches",
-      "price": 2000,
-      "available_from": "Available from today",
-      "age": "3 Months",
-      "availability": "available",
-      "product_url": "",
-      "photos": [
-        "Single mattress-1-.jpeg"
       ]
     },
     {
